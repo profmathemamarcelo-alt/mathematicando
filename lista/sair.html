@@ -1,0 +1,27 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Sair da lista · Mathematicando</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#F4F7FC;color:#0F2547}
+header{background:#0F2547;padding:18px 20px;border-bottom:5px solid #FFD23F;text-align:center}header a{color:#fff;font-weight:800;letter-spacing:.6px;text-decoration:none}header i{font-style:normal;color:#27E6D2}
+main{max-width:480px;margin:20px auto;padding:20px;background:#fff;border:1px solid #d5deee;border-radius:16px;width:calc(100% - 32px)}
+h1{font-size:22px;margin:0 0 8px}p{margin:0 0 14px}label{display:block;font-weight:700;margin:0 0 6px}a{color:#0A5FA8}
+input{width:100%;font:inherit;padding:13px 12px;border:1.5px solid #8494b3;border-radius:10px;margin:0 0 16px}
+button{width:100%;font:inherit;font-weight:800;padding:14px;border:0;border-radius:12px;background:#0F2547;color:#fff;cursor:pointer}button:disabled{opacity:.6}
+:focus-visible{outline:3px solid #0A7F76;outline-offset:2px}
+</style></head><body>
+<header><a href="../">MATHEMATICAND<i>O</i></a></header>
+<main><h1>Sair da lista</h1>
+<form id="f" novalidate><p>Seu e-mail e os dados ligados a ele serão apagados da planilha.</p>
+<label for="email">Seu e-mail</label><input type="email" id="email" autocomplete="email" maxlength="120">
+<button id="b">Apagar meus dados</button></form>
+<p id="m" role="alert"></p></main>
+<script src="config.js"></script><script src="envio.js"></script>
+<script>
+document.getElementById('f').addEventListener('submit',function(ev){ev.preventDefault();
+var e=document.getElementById('email').value.trim(),m=document.getElementById('m'),b=document.getElementById('b');
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e)){m.textContent='Confira o e-mail. Exemplo: nome@email.com';return}
+b.disabled=true;m.textContent='Apagando…';
+enviar(new URLSearchParams({acao:'sair',email:e})).then(function(){document.getElementById('f').hidden=true;m.textContent='Pronto. Se esse e-mail estava na lista, ele foi apagado.'},
+function(){b.disabled=false;m.innerHTML='Não consegui concluir agora. Tente de novo ou peça por mensagem no Instagram <a href="https://www.instagram.com/mathematicand0/">@mathematicand0</a>.'})});
+</script></body></html>
