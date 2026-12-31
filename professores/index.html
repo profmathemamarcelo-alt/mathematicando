@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roteiro de aula grátis: 0,999... = 1</title>
+<meta name="claude:search" content="Página de cadastro para professores de Matemática baixarem um roteiro de aula grátis sobre 0,999... = 1. A pessoa vota, preenche nome, e-mail e anos em que leciona e abre o PDF. Fundo azul-marinho com amarelo e avatar ilustrado.">
+<meta name="description" content="Aula pronta de 50 minutos para professores de Matemática: roteiro, lista com 8 questões, desafio e gabarito comentado. PDF grátis do Prof. Marcelo.">
+<style>
+@font-face{font-family:PoppinsXB;src:url(poppins-xb.woff2) format("woff2");font-display:swap}
+*,::before{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;color-scheme:light;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#0F2547;color:#fff;overflow-x:clip}
+h1,.conta,h2{font-family:PoppinsXB,system-ui,sans-serif;font-weight:800;text-wrap:balance}
+:focus-visible{outline:3px solid #27E6D2;outline-offset:3px}
+.tudo{max-width:1120px;margin:0 auto;padding:18px 18px 40px;display:grid;gap:0 48px}
+.marca{font-weight:800;letter-spacing:.6px;color:#fff;text-decoration:none;padding:8px 0;justify-self:start}
+.marca i{font-style:normal;color:#27E6D2}
+h1{font-size:clamp(34px,9.4vw,56px);line-height:1.06;margin:14px 0 12px}
+.sub{margin:0 0 22px;color:#dbe7ff;font-size:18px;max-width:34em}
+.voto{background:#091a35;border-radius:22px;padding:20px}
+.conta{display:flex;align-items:center;justify-content:center;gap:.22em;font-size:clamp(44px,14vw,76px);line-height:1.1;color:#27E6D2;margin:0 0 16px}
+.conta b{color:#FFD23F;font-weight:inherit}
+.conta span{display:grid;place-items:center;width:1.05em;height:1.05em;border:3px dashed #6f86b3;border-radius:14px;color:#fff;font-size:.72em}
+.conta span.cheio{border-style:solid;border-color:#FFD23F}
+.opc{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.opc button{font:inherit;font-weight:700;min-height:50px;border-radius:14px;border:2px solid #6f86b3;background:none;color:#fff;cursor:pointer}
+.opc button:hover{background:#17335f}
+.opc button[aria-pressed=true]{background:#FFD23F;border-color:#FFD23F;color:#0F2547}
+#fala{margin:14px 0 0;min-height:4.5em;color:#dbe7ff}
+.prof{display:block;width:min(72%,330px);height:auto;margin:14px auto 0}
+.cartao{background:#fff;color:#0F2547;border-radius:24px;padding:24px 20px;box-shadow:0 18px 50px #0006;position:relative}
+h2{font-size:25px;line-height:1.15;margin:0 0 6px}
+.cartao p{margin:0 0 18px}
+label.r,legend{display:block;font-weight:700;margin:0 0 7px;padding:0}
+small{font-size:14px;font-weight:400;color:#51607c}
+input[type=email],input[type=text]{width:100%;font:inherit;padding:13px 14px;border:2px solid #b8c5dd;border-radius:14px;background:#F4F7FC;color:#0F2547;margin:0 0 18px}
+input[type=email]:focus,input[type=text]:focus{border-color:#0A7F76;background:#fff;outline:0}
+[aria-invalid=true]{border-color:#A3161B!important}
+fieldset{border:0;margin:0 0 18px;padding:0}
+.fichas{display:flex;flex-wrap:wrap;gap:8px}
+.fichas label,.sn label{position:relative;cursor:pointer}
+.fichas input,.sn input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.fichas span{display:block;padding:10px 15px;border:2px solid #b8c5dd;border-radius:99px;font-weight:600;font-size:15px}
+.fichas input:checked+span{background:#0F2547;border-color:#0F2547;color:#fff}
+.sn{display:grid;gap:10px}
+.sn span{display:block;padding:14px 16px 14px 50px;border:2px solid #b8c5dd;border-radius:16px;font-size:15px}
+.sn span::before{content:"";position:absolute;left:16px;top:15px;width:20px;height:20px;border:2px solid #8494b3;border-radius:50%}
+.sn input:checked+span{border-color:#0A7F76;background:#e9f8f6}
+.sn input:checked+span::before{border:6px solid #0A7F76;width:20px;height:20px}
+.fichas input:focus-visible+span,.sn input:focus-visible+span{outline:3px solid #0A7F76;outline-offset:2px}
+.btn{display:block;width:100%;text-align:center;text-decoration:none;font:inherit;font-size:18px;font-weight:800;padding:17px;border-radius:16px;border:0;background:#FFD23F;color:#0F2547;cursor:pointer}
+.btn:hover{background:#ffc400}.btn:disabled{opacity:.6;cursor:wait}
+.btn.leve{background:#fff;border:2px solid #0F2547;margin-top:10px;padding:14px;font-size:16px}
+.erro{color:#A3161B;font-weight:600}
+.cartao p.fino{font-size:14px;color:#46546f;margin:14px 0 0}
+.cartao a:not(.btn){color:#0A5FA8}
+details{margin-top:14px;font-size:14px;color:#33425f}summary{font-weight:700;cursor:pointer;padding:8px 0}
+ul{padding-left:20px;margin:6px 0 0}li{margin:0 0 8px}
+.mel{position:absolute;left:-9999px}
+.vem{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 24px;margin:34px 0 0;padding:0;list-style:none}
+.vem li{margin:0;color:#dbe7ff;font-size:15px}.vem b{display:block;white-space:nowrap;font:800 34px/1.1 PoppinsXB,system-ui,sans-serif;color:#FFD23F}
+footer{text-align:center;font-size:13px;color:#b9c8e6;padding:0 20px 28px}
+.previa{background:#7a2e00;color:#fff;text-align:center;padding:9px 14px;font-size:14px}
+@media(min-width:900px){.tudo{grid-template-columns:1.08fr 1fr;padding-top:26px;align-items:start}.marca{grid-column:1/-1}.lado{position:sticky;top:20px}.cartao{padding:34px;margin-top:14px}.prof{width:100%;margin-top:20px}.meio{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:20px}.vem{grid-template-columns:1fr 1fr;margin:0;order:-1}}
+@media(max-width:899px){.vem{margin:26px 0 0}.cartao{margin-top:-6px}}
+</style></head><body>
+<div class="previa" id="faixa" hidden>Prévia para aprovação: nada do que for preenchido aqui é enviado.</div>
+<div class="tudo">
+<a class="marca" href="../">MATHEMATICAND<i>O</i></a>
+<div class="lado">
+<h1>Sua turma vota.<br>A aula já está pronta.</h1>
+<p class="sub">50 minutos de Matemática que começam com uma pergunta simples. Vote você primeiro:</p>
+<div class="voto">
+<div class="conta" role="img" aria-label="0,999... comparado com 1">0,999...<span id="sinal">?</span><b>1</b></div>
+<div class="opc" id="opc"><button type="button" data-s="&lt;" aria-pressed="false">menor</button><button type="button" data-s="=" aria-pressed="false">igual</button><button type="button" data-s="&gt;" aria-pressed="false">maior</button></div>
+<p id="fala" aria-live="polite">Toque em uma opção.</p>
+</div>
+<div class="meio">
+<ul class="vem"><li><b>50 min</b>de roteiro, minuto a minuto</li><li><b>8</b>questões para imprimir</li><li><b>1</b>desafio que intriga até professor</li><li><b>100%</b>do gabarito comentado</li></ul>
+<img class="prof" src="avatar.webp" width="640" height="617" alt="Ilustração do Prof. Marcelo mostrando o formulário">
+</div>
+</div>
+<div>
+<section class="cartao" id="pedido">
+<form id="f" novalidate>
+<h2>Receba o roteiro grátis</h2>
+<p>Para professores de Matemática. O PDF abre assim que você enviar.</p>
+<label class="r" for="nome">Seu nome</label>
+<input type="text" id="nome" autocomplete="name" maxlength="80">
+<label class="r" for="email">Seu e-mail</label>
+<input type="email" id="email" autocomplete="email" inputmode="email" maxlength="120">
+<fieldset id="anos"><legend>Em que anos você leciona?</legend><div class="fichas" id="fichas"></div></fieldset>
+<label class="r" for="escola">Em que escola você leciona? <small>(opcional)</small></label>
+<input type="text" id="escola" maxlength="120" autocomplete="organization">
+<fieldset id="novas"><legend>Posso enviar novidades para o seu <span style="white-space:nowrap">e-mail?</span></legend>
+<p style="margin:0 0 10px"><small>Você recebe o roteiro com qualquer uma das respostas. Dá para cancelar quando quiser.</small></p>
+<div class="sn">
+<label><input type="radio" name="nov" id="nov-sim" value="s"><span id="t-sim">Sim, quero receber por e-mail novos materiais de aula, o lançamento do kit de frações e decimais e ofertas do Prof. Marcelo, como o Caderno do Dia.</span></label>
+<label><input type="radio" name="nov" id="nov-nao" value="n"><span id="t-nao">Não, quero só o roteiro.</span></label>
+</div></fieldset>
+<div class="mel" aria-hidden="true"><label>Não preencha<input type="text" id="site" tabindex="-1" autocomplete="off"></label></div>
+<p class="erro" id="erro" role="alert" hidden></p>
+<button class="btn" id="enviar">Abrir o roteiro</button>
+<p class="fino">Nome e e-mail servem para eu avisar sobre correções do roteiro. Novidades e ofertas, só se você marcar “Sim”. Formulário para maiores de 18 anos.</p>
+<details><summary>O que acontece com os seus dados</summary><ul>
+<li><b>Quem recebe:</b> Prof. Marcelo P. Antônio, do Mathematicando. Contato: mensagem no Instagram <a href="https://www.instagram.com/mathematicand0/">@mathematicand0</a>.</li>
+<li><b>Para quê:</b> avisar sobre correções deste roteiro. Escola e anos ajudam a preparar materiais mais úteis.</li>
+<li><b>Onde ficam:</b> no Google Formulários e em uma planilha privada do Google, em servidores que podem ficar fora do Brasil. Se você marcar “Sim”, nome e e-mail também podem ser usados em um serviço de envio de e-mails. Não vendo nem cedo seus dados.</li>
+<li><b>Por quanto tempo:</b> até 24 meses, ou até você pedir a exclusão.</li>
+<li><b>Seus direitos:</b> consultar, corrigir ou excluir seus dados e cancelar os e-mails quando quiser, de graça, por mensagem no Instagram.</li></ul></details>
+</form>
+</section>
+<section class="cartao" id="pronto" tabindex="-1" hidden>
+<h2 id="ptit">Pronto! O roteiro é seu.</h2>
+<p id="pmsg">Abra e salve o PDF agora, porque ele não vai por e-mail.</p>
+<a class="btn" id="pdf" href="roteiro-0999-igual-a-1.pdf" target="_blank" rel="noopener">Abrir o PDF</a>
+<a class="btn leve" id="zap" target="_blank" rel="noopener">Mandar para um colega no WhatsApp</a>
+<p class="fino">Se o PDF não abrir dentro do Instagram, toque no menu do aplicativo e escolha abrir no navegador.</p>
+<p class="fino">O vídeo da aula está no <a href="https://www.instagram.com/mathematicand0/">Instagram</a>. Depois me conte lá como a turma votou.</p>
+</section>
+</div>
+</div>
+<footer>Material autoral do Prof. Marcelo P. Antônio.<br>Contador de acessos anônimo (GoatCounter), sem cookies.</footer>
+<script>
+{
+/* PREVIA = true não envia nada. O envio vai para o Google Formulários do Mathematicando,
+   e as respostas caem na mesma planilha. Se uma pergunta ou opção mudar lá, mude aqui também:
+   o Google recusa opção com texto diferente e a página não consegue ler essa recusa. */
+const PREVIA = false;
+const FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSdMFeb9IJjNA1ezdiifIdLT42VPk2ZOHMFNlFN7U0jZs74NBg/';
+const CAMPO = {nome:'entry.1022407071', escola:'entry.138637797', anos:'entry.2093778002', nov:'entry.623733576'};
+const ANOS = ['6º ano','7º ano','8º ano','9º ano','1ª série do Ensino Médio','2ª série do Ensino Médio','3ª série do Ensino Médio','EJA','Ensino Superior','Ainda não leciono'];
+const CURTO = s => s.replace(' do Ensino Médio', ' EM');
+const FALAS = {
+  '<': 'Então responda: que número fica entre 0,999... e 1? Se são diferentes, tem que haver um.',
+  '=': 'Isso! Agora convença a turma: se fossem diferentes, que número ficaria entre os dois?',
+  '>': 'Olhe 0,9, depois 0,99, depois 0,999. Nenhum passa de 1. Com infinitos noves, passaria?'
+};
+const $ = id => document.getElementById(id);
+const conta = n => { if (!PREVIA) try { goatcounter.count({path:'roteiro-prof-'+n, title:'Roteiro professores: '+n, event:true}); } catch (e) {} };
+$('faixa').hidden = !PREVIA;
+$('fichas').innerHTML = ANOS.map((a, i) => `<label><input type="checkbox" id="ano${i}" value="${a}" aria-label="${a}"><span>${CURTO(a)}</span></label>`).join('');
+$('zap').href = 'https://wa.me/?text=' + encodeURIComponent('Roteiro de aula grátis: 0,999... é igual a 1? https://profmathemamarcelo-alt.github.io/mathematicando/professores/');
+
+$('opc').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  for (const x of $('opc').children) x.setAttribute('aria-pressed', x === b);
+  $('sinal').textContent = b.dataset.s; $('sinal').className = 'cheio';
+  $('fala').textContent = FALAS[b.dataset.s] + ' É assim que a aula começa.';
+  conta('votou');
+});
+
+function erro(t, el) { $('erro').textContent = t; $('erro').hidden = false; if (el.matches('[type=text],[type=email]')) el.setAttribute('aria-invalid', 'true'); el.focus(); }
+$('f').addEventListener('input', () => { $('erro').hidden = true; for (const i of ['nome', 'email']) $(i).removeAttribute('aria-invalid'); });
+$('f').addEventListener('submit', async e => {
+  e.preventDefault();
+  $('erro').hidden = true; for (const i of ['nome', 'email']) $(i).removeAttribute('aria-invalid');
+  const nome = $('nome').value.trim(), email = $('email').value.trim();
+  const anos = [...document.querySelectorAll('#fichas input:checked')].map(x => x.value);
+  const nov = document.querySelector('[name=nov]:checked');
+  if (!nome) return erro('Escreva o seu nome.', $('nome'));
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return erro('Confira o e-mail. Exemplo: nome@email.com', $('email'));
+  if (!anos.length) return erro('Marque pelo menos um ano em que você leciona.', $('ano0'));
+  if (!nov) return erro('Responda se posso enviar novidades: Sim ou Não.', $('nov-sim'));
+  const b = $('enviar'); b.disabled = true; b.textContent = 'Enviando…';
+  const d = new URLSearchParams({emailAddress: email, [CAMPO.nome]: nome, [CAMPO.escola]: $('escola').value.trim(), [CAMPO.nov]: $(nov.value === 's' ? 't-sim' : 't-nao').textContent, fvv: '1', pageHistory: '0'});
+  for (const a of anos) d.append(CAMPO.anos, a);
+  let falhou = false;
+  if (!PREVIA && !$('site').value) {
+    const c = new AbortController(), t = setTimeout(() => c.abort(), 15000);
+    try { await fetch(FORM + 'formResponse', {method: 'POST', mode: 'no-cors', body: d, signal: c.signal}); } catch (x) { falhou = true; }
+    clearTimeout(t);
+  }
+  conta(falhou ? 'falhou' : 'enviou');
+  if (falhou) { $('ptit').textContent = 'O roteiro é seu.'; $('pmsg').innerHTML = 'Seu cadastro não foi enviado, talvez pela conexão. Abra o PDF e, se quiser, <a href="' + FORM + 'viewform">cadastre-se por aqui</a>.'; }
+  $('pedido').hidden = true; $('pronto').hidden = false; $('pronto').focus({preventScroll: true}); $('pronto').scrollIntoView({block: 'center'});
+  $('f').reset(); b.disabled = false; b.textContent = 'Abrir o roteiro';
+});
+$('pdf').addEventListener('click', () => conta('abriu-pdf'));
+}
+</script>
+<script src="../gc.js"></script>
+</body></html>
